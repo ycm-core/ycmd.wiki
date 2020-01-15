@@ -57,7 +57,7 @@ def GetStandardLibraryIndexInSysPath():
 
 ### Tips and tricks
 
-1. If your default `python` is python2, when rebuilding ycmd, remember to use `python build.py`.
+1. If your default `python` is python2, when rebuilding ycmd, remember to use `python3 build.py`.
 2. If you wish to stay on python2 and switch to the `legacy-py2` branch do the following (assuming you already have cloned ycmd):
 
 ```
