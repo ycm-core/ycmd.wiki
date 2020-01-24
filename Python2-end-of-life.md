@@ -55,6 +55,10 @@ def GetStandardLibraryIndexInSysPath():
   raise RuntimeError( 'Could not find standard library path in Python path.' )
 ```
 
+#### `ycmd.utils.ToCppStringCompatible`
+
+Technically, this isn't related to dropping python2. It wasn't needed ever since ycmd switched to pybind11. After dropping `future` and python2, this utility becomes the same thing as `ycmd.utils.ToBytes`.
+
 ### Tips and tricks
 
 1. If your default `python` is python2, when rebuilding ycmd, remember to use `python3 build.py`.
